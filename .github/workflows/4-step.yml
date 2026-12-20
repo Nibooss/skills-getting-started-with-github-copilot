@@ -1,6 +1,7 @@
 name: Step 4
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - "accelerate-with-copilot"
